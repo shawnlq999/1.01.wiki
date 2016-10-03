@@ -1,0 +1,1 @@
+In a pitcher, combine the apples with the orange, apple juice, lemon juice and brandy. Just before serving, add the hard cider. Serve in tall glasses over ice. 
